@@ -1,1 +1,4 @@
-Welcome to the factchecker-plugin-chrome wiki!
+# factchecker-plugin-chrome
+## Welcome to the factchecker-plugin-chrome wiki!
+
+* [Required assets]
